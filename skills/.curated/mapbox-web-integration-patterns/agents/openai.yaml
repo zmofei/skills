@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-web-integration-patterns for guidance on official integration patterns for mapbox gl js across popular web frameworks (react, vue, svelte, an
+  display_name: Mapbox Web Integration Patterns
+  short_description: Official integration patterns for Mapbox GL JS across popular web frameworks (React, Vue, Svelte, Angular). Covers se...

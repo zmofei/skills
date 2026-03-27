@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-maplibre-migration for guidance on guide for migrating from maplibre gl js to mapbox gl js, covering api compatibility, token setup, st
+  display_name: Mapbox Maplibre Migration
+  short_description: Guide for migrating from MapLibre GL JS to Mapbox GL JS, covering API compatibility, token setup, style configuration...

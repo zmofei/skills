@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-cartography for guidance on expert guidance on map design principles, color theory, visual hierarchy, typography, and cartograph
+  display_name: Mapbox Cartography
+  short_description: Expert guidance on map design principles, color theory, visual hierarchy, typography, and cartographic best practices...

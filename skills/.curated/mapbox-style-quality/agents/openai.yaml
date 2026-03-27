@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-style-quality for guidance on expert guidance on validating, optimizing, and ensuring quality of mapbox styles through validation,
+  display_name: Mapbox Style Quality
+  short_description: Expert guidance on validating, optimizing, and ensuring quality of Mapbox styles through validation, accessibility ch...

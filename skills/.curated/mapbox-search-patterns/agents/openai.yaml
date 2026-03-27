@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-search-patterns for guidance on expert guidance on choosing the right mapbox search tool and parameters for geocoding, poi search, a
+  display_name: Mapbox Search Patterns
+  short_description: Expert guidance on choosing the right Mapbox search tool and parameters for geocoding, POI search, and location disco...

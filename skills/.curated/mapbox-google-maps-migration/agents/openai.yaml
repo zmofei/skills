@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-google-maps-migration for guidance on migration guide for developers moving from google maps platform to mapbox gl js, covering api equiva
+  display_name: Mapbox Google Maps Migration
+  short_description: Migration guide for developers moving from Google Maps Platform to Mapbox GL JS, covering API equivalents, pattern tr...

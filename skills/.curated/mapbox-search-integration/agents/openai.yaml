@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-search-integration for guidance on complete workflow for implementing mapbox search in applications - from discovery questions to produ
+  display_name: Mapbox Search Integration
+  short_description: Complete workflow for implementing Mapbox search in applications - from discovery questions to production-ready integ...

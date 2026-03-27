@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-style-patterns for guidance on common style patterns, layer configurations, and recipes for typical mapping scenarios including res
+  display_name: Mapbox Style Patterns
+  short_description: Common style patterns, layer configurations, and recipes for typical mapping scenarios including restaurant finders, ...

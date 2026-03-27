@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-mcp-devkit-patterns for guidance on integration patterns for mapbox mcp devkit server in ai coding assistants. covers setup, style manag
+  display_name: Mapbox Mcp Devkit Patterns
+  short_description: Integration patterns for Mapbox MCP DevKit Server in AI coding assistants. Covers setup, style management, token mana...

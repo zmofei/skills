@@ -1,0 +1,4 @@
+interface:
+  default_prompt: 'Use $mapbox-ios-patterns for guidance on official integration patterns for mapbox maps sdk on ios. covers installation, adding markers, user '
+  display_name: Mapbox Ios Patterns
+  short_description: Official integration patterns for Mapbox Maps SDK on iOS. Covers installation, adding markers, user location, custom ...

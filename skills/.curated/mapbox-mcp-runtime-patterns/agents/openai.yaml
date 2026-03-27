@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-mcp-runtime-patterns for guidance on integration patterns for mapbox mcp server in ai applications and agent frameworks. covers runtime i
+  display_name: Mapbox Mcp Runtime Patterns
+  short_description: Integration patterns for Mapbox MCP Server in AI applications and agent frameworks. Covers runtime integration with p...

@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-token-security for guidance on security best practices for mapbox access tokens, including scope management, url restrictions, rota
+  display_name: Mapbox Token Security
+  short_description: Security best practices for Mapbox access tokens, including scope management, URL restrictions, rotation strategies, ...

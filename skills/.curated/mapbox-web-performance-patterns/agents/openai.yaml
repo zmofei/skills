@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-web-performance-patterns for guidance on performance optimization patterns for mapbox gl js web applications. covers initialization waterfall
+  display_name: Mapbox Web Performance Patterns
+  short_description: Performance optimization patterns for Mapbox GL JS web applications. Covers initialization waterfalls, bundle size, r...

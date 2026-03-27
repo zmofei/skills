@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-android-patterns for guidance on official integration patterns for mapbox maps sdk on android. covers installation, adding markers, u
+  display_name: Mapbox Android Patterns
+  short_description: Official integration patterns for Mapbox Maps SDK on Android. Covers installation, adding markers, user location, cus...

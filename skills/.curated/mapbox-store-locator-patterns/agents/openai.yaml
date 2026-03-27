@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-store-locator-patterns for guidance on common patterns for building store locators, restaurant finders, and location-based search applicati
+  display_name: Mapbox Store Locator Patterns
+  short_description: Common patterns for building store locators, restaurant finders, and location-based search applications with Mapbox. ...

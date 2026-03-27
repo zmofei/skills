@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Use $mapbox-data-visualization-patterns for guidance on patterns for visualizing data on maps including choropleth maps, heat maps, 3d visualizations, data-
+  display_name: Mapbox Data Visualization Patterns
+  short_description: Patterns for visualizing data on maps including choropleth maps, heat maps, 3D visualizations, data-driven styling, a...

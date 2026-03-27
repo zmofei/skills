@@ -1,0 +1,4 @@
+interface:
+  default_prompt: 'Use $mapbox-geospatial-operations for guidance on expert guidance on choosing the right geospatial tool based on problem type, accuracy requirements, '
+  display_name: Mapbox Geospatial Operations
+  short_description: Expert guidance on choosing the right geospatial tool based on problem type, accuracy requirements, and performance n...
